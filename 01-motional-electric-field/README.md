@@ -145,13 +145,19 @@ Work and kinetic energy therefore depend on the observer's frame, transforming c
 This thought experiment mirrors the moving magnet and conductor dilemma that motivated Einstein's 1905 formulation of Special Relativity, leading to two core insights:
 
 1. **Fields Are Observer-Dependent:** Electric and magnetic fields are not separate absolute entities—they are frame-dependent 3D projections of a single four-dimensional **electromagnetic field tensor**:
-   $$
-   F^{\mu\nu} = \begin{pmatrix}
-   0 & -E_x/c & -E_y/c & -E_z/c \\
-   E_x/c & 0 & -B_z & B_y \\
-   E_y/c & B_z & 0 & -B_x \\
-   E_z/c & -B_y & B_x & 0
-   \end{pmatrix}
+
+```math
+F^{\mu\nu} = \begin{pmatrix}
+0 & -E_x/c & -E_y/c & -E_z/c \\
+E_x/c & 0 & -B_z & B_y \\
+E_y/c & B_z & 0 & -B_x \\
+E_z/c & -B_y & B_x & 0
+\end{pmatrix}
+```
+
+2. **Physical Events Remain Invariant:** Although the trajectories differ geometrically (a circle in $S$ versus a cycloid in $S'$), both observers agree on every physical event—the maximum height ($y_{\max} = 2R$), the periodic return to the floor ($t = nT$), and the exact relative position between the particle and the box walls.
+
+> **Takeaway:** Electrodynamics and Special Relativity are inseparable. Regardless of which inertial frame you choose, the underlying physical reality remains strictly invariant.
    $$
 2. **Physical Events Remain Invariant:** Although the trajectories differ geometrically (a circle in $S$ versus a cycloid in $S'$), both observers agree on every physical event—the maximum height ($y_{\max} = 2R$), the periodic return to the floor ($t = nT$), and the exact relative position between the particle and the box walls.
 
