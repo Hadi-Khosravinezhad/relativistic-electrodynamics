@@ -31,9 +31,7 @@ reduces solely to the magnetic term:
 - **Trajectory:** The force stays perpendicular to $\mathbf{v}$, bending the path into a circular arc of radius $R = \frac{mv}{qB_0}$ with cyclotron frequency $\omega = \frac{qB_0}{m}$.
 - **Zero Work:** Because $\mathbf{F}_{\mathrm{mag}} \perp \mathbf{v}$ at all times,
 
-  ```math
-  dW = \mathbf{F}_{\mathrm{mag}} \cdot d\mathbf{r} = (\mathbf{F}_{\mathrm{mag}} \cdot \mathbf{v}) \, dt = 0
-  ```
+
 
   The particle's speed $v$ and kinetic energy remain strictly constant.
 
