@@ -23,12 +23,18 @@ $$\mathbf{F} = q \left( \mathbf{E} + \mathbf{v} \times \mathbf{B} \right),$$
 
 reduces solely to the magnetic term:
 
-$$\mathbf{F}_{\mathrm{mag}} = q \left( v \hat{\mathbf{x}} \times (-B_0 \hat{\mathbf{z}}) \right) = -q v B_0 (\hat{\mathbf{x}} \times \hat{\mathbf{z}}) = +q v B_0 \hat{\mathbf{y}}$$
+```math
+\mathbf{F}_{\mathrm{mag}} = q \left( v \hat{\mathbf{x}} \times (-B_0 \hat{\mathbf{z}}) \right) = -q v B_0 (\hat{\mathbf{x}} \times \hat{\mathbf{z}}) = +q v B_0 \hat{\mathbf{y}}
+```
 
 ### Key Results in Frame $S$
 - **Trajectory:** The force stays perpendicular to $\mathbf{v}$, bending the path into a circular arc of radius $R = \frac{mv}{qB_0}$ with cyclotron frequency $\omega = \frac{qB_0}{m}$.
 - **Zero Work:** Because $\mathbf{F}_{\mathrm{mag}} \perp \mathbf{v}$ at all times,
-  $$dW = \mathbf{F}_{\mathrm{mag}} \cdot d\mathbf{r} = (\mathbf{F}_{\mathrm{mag}} \cdot \mathbf{v}) \, dt = 0.$$
+
+  ```math
+  dW = \mathbf{F}_{\mathrm{mag}} \cdot d\mathbf{r} = (\mathbf{F}_{\mathrm{mag}} \cdot \mathbf{v}) \, dt = 0
+  ```
+
   The particle's speed $v$ and kinetic energy remain strictly constant.
 
 ### Numerical Simulation ($S$)
