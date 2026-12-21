@@ -64,7 +64,7 @@ To account for the upward force $\mathbf{F}' \approx \mathbf{F} = +q v B_0 \hat{
 
 $$\mathbf{F}' = q \mathbf{E}' \implies \mathbf{E}' = +v B_0 \hat{\mathbf{y}}'$$
 
-*(For arbitrary speeds $v$, the exact Lorentz transformation gives $\mathbf{E}' = \gamma v B_0 \hat{\mathbf{y}}'$ and $\mathbf{B}' = -\gamma B_0 \hat{\mathbf{z}}'$, reducing to the expressions used here when $v \ll c$.)*
+> **Note:** For arbitrary speeds $v$, the exact Lorentz transformation gives $\mathbf{E}' = \gamma v B_0 \hat{\mathbf{y}}'$ and $\mathbf{B}' = -\gamma B_0 \hat{\mathbf{z}}'$, reducing to the expressions used here when $v \ll c$.
 
 What frame $S$ attributes to a velocity-dependent magnetic force, frame $S'$ experiences directly as an electric field pulling the charge upward:
 
