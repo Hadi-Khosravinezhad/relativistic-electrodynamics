@@ -158,7 +158,7 @@ E_z/c & -B_y & B_x & 0
 2. **Physical Events Remain Invariant:** Although the trajectories differ geometrically (a circle in $S$ versus a cycloid in $S'$), both observers agree on every physical event—the maximum height ($y_{\max} = 2R$), the periodic return to the floor ($t = nT$), and the exact relative position between the particle and the box walls.
 
 > **Takeaway:** Electrodynamics and Special Relativity are inseparable. Regardless of which inertial frame you choose, the underlying physical reality remains strictly invariant.
-   $$
+   
 2. **Physical Events Remain Invariant:** Although the trajectories differ geometrically (a circle in $S$ versus a cycloid in $S'$), both observers agree on every physical event—the maximum height ($y_{\max} = 2R$), the periodic return to the floor ($t = nT$), and the exact relative position between the particle and the box walls.
 
 > **Takeaway:** Electrodynamics and Special Relativity are inseparable. Regardless of which inertial frame you choose, the underlying physical reality remains strictly invariant.
